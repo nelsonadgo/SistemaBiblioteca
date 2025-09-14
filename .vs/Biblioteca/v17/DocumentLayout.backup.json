@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\nelso\\Tecnicatura en Desarrollo de Software\\3er Cuatrimestre\\Desarrollo de Sistemas Orientado a Objetos\\Semana 5\\Biblioteca\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{777CE66C-1016-4FD2-B641-24FF93830CC9}|Biblioteca\\Colecciones.csproj|c:\\users\\nelso\\tecnicatura en desarrollo de software\\3er cuatrimestre\\desarrollo de sistemas orientado a objetos\\semana 5\\biblioteca\\biblioteca\\lector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{777CE66C-1016-4FD2-B641-24FF93830CC9}|Biblioteca\\Colecciones.csproj|solutionrelative:biblioteca\\lector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{777CE66C-1016-4FD2-B641-24FF93830CC9}|Biblioteca\\Colecciones.csproj|c:\\users\\nelso\\tecnicatura en desarrollo de software\\3er cuatrimestre\\desarrollo de sistemas orientado a objetos\\semana 5\\biblioteca\\biblioteca\\biblioteca.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{777CE66C-1016-4FD2-B641-24FF93830CC9}|Biblioteca\\Colecciones.csproj|solutionrelative:biblioteca\\biblioteca.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{777CE66C-1016-4FD2-B641-24FF93830CC9}|Biblioteca\\Colecciones.csproj|c:\\users\\nelso\\tecnicatura en desarrollo de software\\3er cuatrimestre\\desarrollo de sistemas orientado a objetos\\semana 5\\biblioteca\\biblioteca\\test.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{777CE66C-1016-4FD2-B641-24FF93830CC9}|Biblioteca\\Colecciones.csproj|solutionrelative:biblioteca\\test.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{777CE66C-1016-4FD2-B641-24FF93830CC9}|Biblioteca\\Colecciones.csproj|c:\\users\\nelso\\tecnicatura en desarrollo de software\\3er cuatrimestre\\desarrollo de sistemas orientado a objetos\\semana 5\\biblioteca\\biblioteca\\libro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{777CE66C-1016-4FD2-B641-24FF93830CC9}|Biblioteca\\Colecciones.csproj|solutionrelative:biblioteca\\libro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Lector.cs",
+              "DocumentMoniker": "C:\\Users\\nelso\\Tecnicatura en Desarrollo de Software\\3er Cuatrimestre\\Desarrollo de Sistemas Orientado a Objetos\\Semana 5\\Biblioteca\\Biblioteca\\Lector.cs",
+              "RelativeDocumentMoniker": "Biblioteca\\Lector.cs",
+              "ToolTip": "C:\\Users\\nelso\\Tecnicatura en Desarrollo de Software\\3er Cuatrimestre\\Desarrollo de Sistemas Orientado a Objetos\\Semana 5\\Biblioteca\\Biblioteca\\Lector.cs",
+              "RelativeToolTip": "Biblioteca\\Lector.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAswDoAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T21:27:10.267Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Libro.cs",
+              "DocumentMoniker": "C:\\Users\\nelso\\Tecnicatura en Desarrollo de Software\\3er Cuatrimestre\\Desarrollo de Sistemas Orientado a Objetos\\Semana 5\\Biblioteca\\Biblioteca\\Libro.cs",
+              "RelativeDocumentMoniker": "Biblioteca\\Libro.cs",
+              "ToolTip": "C:\\Users\\nelso\\Tecnicatura en Desarrollo de Software\\3er Cuatrimestre\\Desarrollo de Sistemas Orientado a Objetos\\Semana 5\\Biblioteca\\Biblioteca\\Libro.cs",
+              "RelativeToolTip": "Biblioteca\\Libro.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAgwCoAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T19:11:51.928Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Biblioteca.cs",
+              "DocumentMoniker": "C:\\Users\\nelso\\Tecnicatura en Desarrollo de Software\\3er Cuatrimestre\\Desarrollo de Sistemas Orientado a Objetos\\Semana 5\\Biblioteca\\Biblioteca\\Biblioteca.cs",
+              "RelativeDocumentMoniker": "Biblioteca\\Biblioteca.cs",
+              "ToolTip": "C:\\Users\\nelso\\Tecnicatura en Desarrollo de Software\\3er Cuatrimestre\\Desarrollo de Sistemas Orientado a Objetos\\Semana 5\\Biblioteca\\Biblioteca\\Biblioteca.cs",
+              "RelativeToolTip": "Biblioteca\\Biblioteca.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwGIAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T18:25:59.091Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Test.cs",
+              "DocumentMoniker": "C:\\Users\\nelso\\Tecnicatura en Desarrollo de Software\\3er Cuatrimestre\\Desarrollo de Sistemas Orientado a Objetos\\Semana 5\\Biblioteca\\Biblioteca\\Test.cs",
+              "RelativeDocumentMoniker": "Biblioteca\\Test.cs",
+              "ToolTip": "C:\\Users\\nelso\\Tecnicatura en Desarrollo de Software\\3er Cuatrimestre\\Desarrollo de Sistemas Orientado a Objetos\\Semana 5\\Biblioteca\\Biblioteca\\Test.cs",
+              "RelativeToolTip": "Biblioteca\\Test.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwCMAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T17:46:40.156Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
